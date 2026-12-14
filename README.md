@@ -1,10 +1,11 @@
 <div align="center">
 
-<img src="assets/download.jpg">
-
-# ✦ Olá, eu sou Vallentina! ✦
+  ✦ Olá, eu sou Vallentina! ✦
 
 ### 💜 Estudante de programação | Explorando tecnologia e criatividade
+
+<img src="download.jpg">
+
 
 *Bem-vindo(a) ao meu cantinho no GitHub!*
 
