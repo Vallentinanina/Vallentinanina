@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/windows95.jpg" alt="Área de trabalho retrô do Windows 95" width="100%">
+<img src="assets/download.jpg">
 
 # ✦ Olá, eu sou Vallentina! ✦
 
