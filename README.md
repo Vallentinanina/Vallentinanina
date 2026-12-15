@@ -2,14 +2,14 @@
 
   ✦ Olá, eu sou Vallentina! ✦
 
-### 💜 Estudante de programação | Explorando tecnologia e criatividade
+### 💜 Estudante de Ciência da Computação | Software, Hardware e Arte 💜
 
 <img src="download.jpg">
 
 
 *Bem-vindo(a) ao meu cantinho no GitHub!*
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Aprendendo+e+construindo+um+projeto+de+cada+vez;Python+%7C+HTML+%7C+CSS+%7C+JavaScript;Explorando+o+mundo+da+programa%C3%A7%C3%A3o)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Amanhã+é+um+outro+dia;Python+%7C+HTML+%7C+CSS+%7C+JavaScript;Explorando+o+mundo+da+programa%C3%A7%C3%A3o)](https://git.io/typing-svg)
 
 </div>
 
@@ -70,6 +70,6 @@ Aqui vou reunir projetos que fiz durante minha formação.
 
 ### ✧ Obrigada por visitar meu perfil! ✧
 
-*“Todo projeto começa com uma linha de código.”* 💜
+*“Quanto mais estudo, mais sinto que minha mente nisso é insaciável.. - Ada Lovelace”* 💜
 
 </div>
