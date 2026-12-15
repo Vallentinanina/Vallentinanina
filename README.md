@@ -15,16 +15,29 @@
 
 ---
 
-## 🪻 Sobre mim
 
-- 🎓 Sou estudante de programação.
-- 💻 Professora de Robotica e Programação do CNA Apucarana.
-- 🧠 Tenho interesse em inteligência artificial, biologia, circuitos e na área academica.
-- 🌱 Sempre buscando aprender algo novo e transformar ideias em projetos.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h2>🪻 Sobre mim</h2>
+      <ul>
+        <li>🎓 Sou estudante de programação.</li>
+        <li>💻 Professora de Robótica e Programação do CNA Apucarana.</li>
+        <li>🧠 Tenho interesse em inteligência artificial, biologia, circuitos e na área acadêmica.</li>
+        <li>🌱 Sempre buscando aprender algo novo e transformar ideias em projetos.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h2>🐍 Minhas contribuições</h2>
+      <ul>
+        <li>★ Inglês avançado pelo CNA.</li>
+        <li>⏻ Python pela Fundação Bradesco.</li>
+        <li>➤ Professora de Scratch, Microbit, Roblox Studio, GameMaker, Construct 3, Python, JavaScript, CSS, Ciência de Dados e Inteligência Artificial.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
-## 🛠️ Tecnologias
-
-<div align="center">
 
 ![Python](https://img.shields.io/badge/Python-7B68B8?style=for-the-badge&logo=python&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-7B68B8?style=for-the-badge&logo=html5&logoColor=white)
@@ -32,6 +45,10 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-7B68B8?style=for-the-badge&logo=javascript&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-7B68B8?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-7B68B8?style=for-the-badge&logo=github&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-7B68B8?style=for-the-badge&logo=arduino&logoColor=white)
+![Micro:bit](https://img.shields.io/badge/Micro%3Abit-7B68B8?style=for-the-badge&logo=bbc&logoColor=white)
+![Scratch](https://img.shields.io/badge/Scratch-7B68B8?style=for-the-badge&logo=scratch&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-7B68B8?style=for-the-badge&logo=postgresql&logoColor=white)
 
 </div>
 
@@ -49,13 +66,7 @@ Aqui vou reunir projetos que fiz durante minha formação.
 
 
 
-## 🐍 Minhas contribuições
 
-- ͙͘͡★ Inglês avançado pelo CNA
-- ⏻ Python pela Fundação Bradesco
-- ➤ Professora de: Scratch, Microbit, Roblox Studio, GameMaker, Construct 3, Python, JavaScript, CSS, Ciência de Dados e Inteligência Artifical
-
-<div align="center">
 
 ### ✧ Obrigada por visitar meu perfil! ✧
 
